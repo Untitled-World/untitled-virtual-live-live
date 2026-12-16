@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7696603731476785749
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8177599707842896708
+  },
+  "m_Name": "",
+  "color": {
+    "r": 0.996512770652771,
+    "g": 0.6508130431175232,
+    "b": 0.09516602754592896,
+    "a": 1.0
+  },
+  "intensity": 1.0,
+  "autoDisableRenderer": 0
+}
