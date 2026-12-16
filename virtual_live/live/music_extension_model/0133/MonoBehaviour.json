@@ -1,0 +1,43 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5037450611336650475
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5896897192748126208
+  },
+  "m_Name": "",
+  "time": 0.0,
+  "imageType": 2,
+  "monitorAspect": {
+    "x": 16.0,
+    "y": 9.0
+  },
+  "tileX": 5,
+  "tileY": 5,
+  "isOverrideBgTextureTilingOffset": 0,
+  "bgTexTilingX": 1.0,
+  "bgTexTilingY": 1.0,
+  "bgTexOffsetX": 0.0,
+  "bgTexOffsetY": 0.0,
+  "fps": 10,
+  "brightness": 1.0,
+  "fade": 0.0,
+  "fadeColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "overrideIntensity": 0,
+  "intensity": 0.10000000149011612,
+  "baseColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "characterIndex": 0
+}

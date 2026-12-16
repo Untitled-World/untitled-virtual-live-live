@@ -1,0 +1,1194 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7978323448118817629
+  },
+  "m_Name": "0016_newyearkuyamumirai",
+  "id": "0016_newyearkuyamumirai",
+  "avatarEvents": [
+    {
+      "bar": 0,
+      "barProgress": 0.0,
+      "avatarMotionId": 34,
+      "loopBars": 2.0,
+      "offset": 0.05000000074505806
+    },
+    {
+      "bar": 0,
+      "barProgress": 0.0,
+      "avatarMotionId": 35,
+      "loopBars": 0.5,
+      "offset": 0.05000000074505806
+    },
+    {
+      "bar": 0,
+      "barProgress": 0.5,
+      "avatarMotionId": 35,
+      "loopBars": 1.0,
+      "offset": 0.02500000037252903
+    },
+    {
+      "bar": 7,
+      "barProgress": 0.949999988079071,
+      "avatarMotionId": 32,
+      "loopBars": 0.5,
+      "offset": 0.02500000037252903
+    },
+    {
+      "bar": 23,
+      "barProgress": 0.800000011920929,
+      "avatarMotionId": 34,
+      "loopBars": 1.0,
+      "offset": 0.05000000074505806
+    },
+    {
+      "bar": 39,
+      "barProgress": 0.800000011920929,
+      "avatarMotionId": 2,
+      "loopBars": 1.0,
+      "offset": 0.05000000074505806
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.800000011920929,
+      "avatarMotionId": 32,
+      "loopBars": 0.5,
+      "offset": 0.05000000074505806
+    },
+    {
+      "bar": 79,
+      "barProgress": 0.5,
+      "avatarMotionId": 35,
+      "loopBars": 0.5,
+      "offset": 0.05000000074505806
+    }
+  ],
+  "penlightEvents": [
+    {
+      "bar": 0,
+      "barProgress": 0.5,
+      "penlightColorId": 26,
+      "penlightRangeStart": 0.5,
+      "penlightRangeEnd": 1.0,
+      "offset": 2.0
+    },
+    {
+      "bar": 0,
+      "barProgress": 0.5,
+      "penlightColorId": 32,
+      "penlightRangeStart": 0.0,
+      "penlightRangeEnd": 0.5,
+      "offset": 2.0
+    }
+  ],
+  "soundEffectEvents": [
+    {
+      "bar": 0,
+      "barProgress": 0.0,
+      "soundEffect": "se_vl_0002"
+    },
+    {
+      "bar": 79,
+      "barProgress": 0.5,
+      "soundEffect": "se_vl_0005"
+    },
+    {
+      "bar": 7,
+      "barProgress": 0.10000000149011612,
+      "soundEffect": "SE_VL_SCE_029"
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.800000011920929,
+      "soundEffect": "SE_VL_SCE_029"
+    }
+  ],
+  "ambientLightEvents": [
+    {
+      "bar": 0,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.04313725605607033,
+        "g": 0.19607843458652496,
+        "b": 0.29411765933036804,
+        "a": 1.0
+      },
+      "intensity": 0.009999999776482582,
+      "characterIndex": -1,
+      "duration": 0.0
+    },
+    {
+      "bar": 7,
+      "barProgress": 0.8999999761581421,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.800000011920929,
+      "characterIndex": -1,
+      "duration": 2.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.04313725605607033,
+        "g": 0.19607843458652496,
+        "b": 0.29411765933036804,
+        "a": 1.0
+      },
+      "intensity": 0.10000000149011612,
+      "characterIndex": -1,
+      "duration": 2.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.6000000238418579,
+      "color": {
+        "r": 0.0,
+        "g": 0.9215686321258545,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "intensity": 0.800000011920929,
+      "characterIndex": -1,
+      "duration": 2.0
+    },
+    {
+      "bar": 61,
+      "barProgress": 0.5,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.05000000074505806,
+      "characterIndex": -1,
+      "duration": 2.0
+    },
+    {
+      "bar": 6,
+      "barProgress": 0.8999999761581421,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 0,
+      "duration": 2.0
+    },
+    {
+      "bar": 6,
+      "barProgress": 0.8999999761581421,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 1,
+      "duration": 2.0
+    },
+    {
+      "bar": 6,
+      "barProgress": 0.8999999761581421,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 2,
+      "duration": 2.0
+    },
+    {
+      "bar": 6,
+      "barProgress": 0.8999999761581421,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 3,
+      "duration": 2.0
+    },
+    {
+      "bar": 6,
+      "barProgress": 0.8999999761581421,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 4,
+      "duration": 2.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.800000011920929,
+      "characterIndex": 0,
+      "duration": 2.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.800000011920929,
+      "characterIndex": 1,
+      "duration": 2.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.800000011920929,
+      "characterIndex": 2,
+      "duration": 2.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.800000011920929,
+      "characterIndex": 3,
+      "duration": 2.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.800000011920929,
+      "characterIndex": 4,
+      "duration": 2.0
+    },
+    {
+      "bar": 39,
+      "barProgress": 0.5,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.009999999776482582,
+      "characterIndex": -1,
+      "duration": 1.0
+    },
+    {
+      "bar": 39,
+      "barProgress": 0.5,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 0,
+      "duration": 2.0
+    },
+    {
+      "bar": 39,
+      "barProgress": 0.5,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 1,
+      "duration": 2.0
+    },
+    {
+      "bar": 39,
+      "barProgress": 0.5,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 2,
+      "duration": 2.0
+    },
+    {
+      "bar": 39,
+      "barProgress": 0.5,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 3,
+      "duration": 2.0
+    },
+    {
+      "bar": 39,
+      "barProgress": 0.5,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 4,
+      "duration": 2.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.4000000059604645,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.05000000074505806,
+      "characterIndex": 0,
+      "duration": 2.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.4000000059604645,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.05000000074505806,
+      "characterIndex": 1,
+      "duration": 2.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.4000000059604645,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.05000000074505806,
+      "characterIndex": 2,
+      "duration": 2.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.4000000059604645,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.05000000074505806,
+      "characterIndex": 3,
+      "duration": 2.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.4000000059604645,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.05000000074505806,
+      "characterIndex": 4,
+      "duration": 2.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.8500000238418579,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 0,
+      "duration": 2.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.8500000238418579,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 1,
+      "duration": 2.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.8500000238418579,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 2,
+      "duration": 2.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.8500000238418579,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 3,
+      "duration": 2.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.8500000238418579,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 4,
+      "duration": 2.0
+    },
+    {
+      "bar": 59,
+      "barProgress": 0.5,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.75,
+      "characterIndex": 0,
+      "duration": 1.0
+    },
+    {
+      "bar": 59,
+      "barProgress": 0.5,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.75,
+      "characterIndex": 1,
+      "duration": 1.0
+    },
+    {
+      "bar": 59,
+      "barProgress": 0.5,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.75,
+      "characterIndex": 2,
+      "duration": 1.0
+    },
+    {
+      "bar": 59,
+      "barProgress": 0.5,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.75,
+      "characterIndex": 3,
+      "duration": 1.0
+    },
+    {
+      "bar": 59,
+      "barProgress": 0.5,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.75,
+      "characterIndex": 4,
+      "duration": 1.0
+    },
+    {
+      "bar": 61,
+      "barProgress": 0.20000000298023224,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 0,
+      "duration": 1.0
+    },
+    {
+      "bar": 61,
+      "barProgress": 0.20000000298023224,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 1,
+      "duration": 1.0
+    },
+    {
+      "bar": 61,
+      "barProgress": 0.20000000298023224,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 2,
+      "duration": 1.0
+    },
+    {
+      "bar": 61,
+      "barProgress": 0.20000000298023224,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 3,
+      "duration": 1.0
+    },
+    {
+      "bar": 61,
+      "barProgress": 0.20000000298023224,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 4,
+      "duration": 1.0
+    },
+    {
+      "bar": 72,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.699999988079071,
+      "characterIndex": 0,
+      "duration": 2.0
+    },
+    {
+      "bar": 72,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.699999988079071,
+      "characterIndex": 1,
+      "duration": 2.0
+    },
+    {
+      "bar": 72,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.699999988079071,
+      "characterIndex": 2,
+      "duration": 2.0
+    },
+    {
+      "bar": 72,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.699999988079071,
+      "characterIndex": 3,
+      "duration": 2.0
+    },
+    {
+      "bar": 72,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.699999988079071,
+      "characterIndex": 4,
+      "duration": 2.0
+    },
+    {
+      "bar": 79,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.20000000298023224,
+      "characterIndex": 0,
+      "duration": 2.0
+    },
+    {
+      "bar": 79,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.20000000298023224,
+      "characterIndex": 1,
+      "duration": 2.0
+    },
+    {
+      "bar": 79,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.20000000298023224,
+      "characterIndex": 2,
+      "duration": 2.0
+    },
+    {
+      "bar": 79,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.20000000298023224,
+      "characterIndex": 3,
+      "duration": 2.0
+    },
+    {
+      "bar": 79,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5882353186607361,
+        "a": 1.0
+      },
+      "intensity": 0.20000000298023224,
+      "characterIndex": 4,
+      "duration": 2.0
+    }
+  ],
+  "fogEvents": [
+    {
+      "bar": 0,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.7490196228027344
+      },
+      "near": 0.0,
+      "far": 14.0,
+      "duration": 1.0
+    },
+    {
+      "bar": 7,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.8941176533699036,
+        "g": 0.4627451002597809,
+        "b": 0.7764706015586853,
+        "a": 0.250980406999588
+      },
+      "near": 0.0,
+      "far": 16.0,
+      "duration": 0.5
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.26274511218070984,
+        "g": 0.7137255072593689,
+        "b": 0.8784313797950745,
+        "a": 0.250980406999588
+      },
+      "near": 0.0,
+      "far": 14.0,
+      "duration": 0.5
+    },
+    {
+      "bar": 39,
+      "barProgress": 0.5,
+      "color": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.7490196228027344
+      },
+      "near": 0.0,
+      "far": 14.0,
+      "duration": 0.5
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.5,
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.3176470696926117,
+        "b": 0.5921568870544434,
+        "a": 0.250980406999588
+      },
+      "near": 0.0,
+      "far": 14.0,
+      "duration": 0.5
+    },
+    {
+      "bar": 64,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.26274511218070984,
+        "g": 0.7137255072593689,
+        "b": 0.8784313797950745,
+        "a": 0.250980406999588
+      },
+      "near": 0.0,
+      "far": 14.0,
+      "duration": 0.5
+    },
+    {
+      "bar": 79,
+      "barProgress": 0.4000000059604645,
+      "color": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+      },
+      "near": 0.0,
+      "far": 0.0,
+      "duration": 0.0
+    },
+    {
+      "bar": 79,
+      "barProgress": 0.800000011920929,
+      "color": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "near": 0.0,
+      "far": 0.0,
+      "duration": 1.0
+    }
+  ],
+  "effectEvents": [
+    {
+      "bar": 0,
+      "barProgress": 0.5,
+      "assetbundleName": "stage_lensflare_kym",
+      "characterIndex": -1,
+      "duration": 78.0
+    },
+    {
+      "bar": 0,
+      "barProgress": 0.5,
+      "assetbundleName": "stage_spot_light_big_floor",
+      "characterIndex": -1,
+      "duration": 6.0
+    },
+    {
+      "bar": 7,
+      "barProgress": 0.5,
+      "assetbundleName": "stage_candle_kym",
+      "characterIndex": -1,
+      "duration": 31.5
+    },
+    {
+      "bar": 7,
+      "barProgress": 0.10000000149011612,
+      "assetbundleName": "stage_smoke_back",
+      "characterIndex": -1,
+      "duration": 2.0
+    },
+    {
+      "bar": 7,
+      "barProgress": 0.10000000149011612,
+      "assetbundleName": "stage_smoke_front",
+      "characterIndex": -1,
+      "duration": 2.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.5,
+      "assetbundleName": "stage_candle_kym",
+      "characterIndex": -1,
+      "duration": 22.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.5,
+      "assetbundleName": "stage_candle_kym",
+      "characterIndex": -1,
+      "duration": 22.0
+    },
+    {
+      "bar": 0,
+      "barProgress": 0.5,
+      "assetbundleName": "stage_spot_light_big_high0_nofloor",
+      "characterIndex": -1,
+      "duration": 6.0
+    },
+    {
+      "bar": 7,
+      "barProgress": 0.8999999761581421,
+      "assetbundleName": "stage_flower_night_kuyamu",
+      "characterIndex": -1,
+      "duration": 17.0
+    },
+    {
+      "bar": 39,
+      "barProgress": 0.4000000059604645,
+      "assetbundleName": "stage_flower_night_kuyamu",
+      "characterIndex": -1,
+      "duration": 25.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.8999999761581421,
+      "assetbundleName": "stage_dust_blue",
+      "characterIndex": -1,
+      "duration": 17.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.8999999761581421,
+      "assetbundleName": "stage_25sekai",
+      "characterIndex": -1,
+      "duration": 24.0
+    },
+    {
+      "bar": 6,
+      "barProgress": 0.10000000149011612,
+      "assetbundleName": "stage_spot_light_small_high1",
+      "characterIndex": 0,
+      "duration": 17.100000381469727
+    },
+    {
+      "bar": 6,
+      "barProgress": 0.10000000149011612,
+      "assetbundleName": "stage_spot_light_small_high1",
+      "characterIndex": 1,
+      "duration": 17.100000381469727
+    },
+    {
+      "bar": 6,
+      "barProgress": 0.10000000149011612,
+      "assetbundleName": "stage_spot_light_small_high1",
+      "characterIndex": 2,
+      "duration": 17.100000381469727
+    },
+    {
+      "bar": 6,
+      "barProgress": 0.10000000149011612,
+      "assetbundleName": "stage_spot_light_small_high1",
+      "characterIndex": 3,
+      "duration": 17.100000381469727
+    },
+    {
+      "bar": 6,
+      "barProgress": 0.10000000149011612,
+      "assetbundleName": "stage_spot_light_small_high1",
+      "characterIndex": 4,
+      "duration": 17.100000381469727
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.0,
+      "assetbundleName": "stage_spot_light_big_floor",
+      "characterIndex": -1,
+      "duration": 15.0
+    },
+    {
+      "bar": 39,
+      "barProgress": 0.20000000298023224,
+      "assetbundleName": "stage_spot_light_small_high0",
+      "characterIndex": 0,
+      "duration": 8.149999618530273
+    },
+    {
+      "bar": 39,
+      "barProgress": 0.20000000298023224,
+      "assetbundleName": "stage_spot_light_small_high0",
+      "characterIndex": 1,
+      "duration": 8.149999618530273
+    },
+    {
+      "bar": 39,
+      "barProgress": 0.20000000298023224,
+      "assetbundleName": "stage_spot_light_small_high0",
+      "characterIndex": 2,
+      "duration": 8.149999618530273
+    },
+    {
+      "bar": 39,
+      "barProgress": 0.20000000298023224,
+      "assetbundleName": "stage_spot_light_small_high0",
+      "characterIndex": 3,
+      "duration": 8.149999618530273
+    },
+    {
+      "bar": 39,
+      "barProgress": 0.20000000298023224,
+      "assetbundleName": "stage_spot_light_small_high0",
+      "characterIndex": 4,
+      "duration": 8.149999618530273
+    },
+    {
+      "bar": 60,
+      "barProgress": 0.25,
+      "assetbundleName": "stage_spot_light_small_high1",
+      "characterIndex": 0,
+      "duration": 11.5
+    },
+    {
+      "bar": 60,
+      "barProgress": 0.25,
+      "assetbundleName": "stage_spot_light_small_high1",
+      "characterIndex": 1,
+      "duration": 11.5
+    },
+    {
+      "bar": 60,
+      "barProgress": 0.25,
+      "assetbundleName": "stage_spot_light_small_high1",
+      "characterIndex": 2,
+      "duration": 11.5
+    },
+    {
+      "bar": 60,
+      "barProgress": 0.25,
+      "assetbundleName": "stage_spot_light_small_high1",
+      "characterIndex": 3,
+      "duration": 11.5
+    },
+    {
+      "bar": 60,
+      "barProgress": 0.25,
+      "assetbundleName": "stage_spot_light_small_high1",
+      "characterIndex": 4,
+      "duration": 11.5
+    },
+    {
+      "bar": 70,
+      "barProgress": 0.5,
+      "assetbundleName": "stage_ray",
+      "characterIndex": -1,
+      "duration": 6.5
+    },
+    {
+      "bar": 64,
+      "barProgress": 0.0,
+      "assetbundleName": "stage_25sekai",
+      "characterIndex": -1,
+      "duration": 11.5
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.800000011920929,
+      "assetbundleName": "stage_spot_light_big_floor",
+      "characterIndex": -1,
+      "duration": 12.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.0,
+      "assetbundleName": "stage_dust_street",
+      "characterIndex": -1,
+      "duration": 13.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.800000011920929,
+      "assetbundleName": "stage_smoke_back",
+      "characterIndex": -1,
+      "duration": 2.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.800000011920929,
+      "assetbundleName": "stage_smoke_front",
+      "characterIndex": -1,
+      "duration": 2.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.5,
+      "assetbundleName": "stage_dust_street",
+      "characterIndex": -1,
+      "duration": 30.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.800000011920929,
+      "assetbundleName": "stage_flower_night_kuyamu",
+      "characterIndex": -1,
+      "duration": 25.200000762939453
+    },
+    {
+      "bar": 63,
+      "barProgress": 0.5,
+      "assetbundleName": "stage_kira_03",
+      "characterIndex": -1,
+      "duration": 7.0
+    },
+    {
+      "bar": 23,
+      "barProgress": 0.75,
+      "assetbundleName": "stage_spot_light_big_floor",
+      "characterIndex": -1,
+      "duration": 16.5
+    }
+  ],
+  "stageEvents": [
+    {
+      "bar": 47,
+      "barProgress": 0.5,
+      "assetbundleName": "night_searchlight_on",
+      "loopBars": 1.0,
+      "stageIndex": 0,
+      "fade": 0.0
+    },
+    {
+      "bar": 7,
+      "barProgress": 0.0,
+      "assetbundleName": "night_kuyamumainlight_pv",
+      "loopBars": 1.0,
+      "stageIndex": 0,
+      "fade": 0.0
+    }
+  ],
+  "extensionModelAnimationEvents": [
+    {
+      "bar": 47,
+      "barProgress": 0.0,
+      "assetbundleName": "night_searchlightcolor_white",
+      "loopBars": 1.0,
+      "fade": 0.0
+    },
+    {
+      "bar": 47,
+      "barProgress": 0.0,
+      "assetbundleName": "night_searchlightcolor_001_01",
+      "loopBars": 3.0,
+      "fade": 0.0
+    },
+    {
+      "bar": 59,
+      "barProgress": 0.0,
+      "assetbundleName": "night_searchlightcolor_clear",
+      "loopBars": 1.0,
+      "fade": 0.0
+    }
+  ],
+  "jumpEvents": [],
+  "actionTimeEvents": [],
+  "penlightTimeEvents": []
+}

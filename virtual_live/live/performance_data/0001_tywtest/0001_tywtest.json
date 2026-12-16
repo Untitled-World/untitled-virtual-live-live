@@ -1,0 +1,806 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7978323448118817629
+  },
+  "m_Name": "0001_tywtest",
+  "id": "0001_tywtest",
+  "avatarEvents": [
+    {
+      "bar": 0,
+      "barProgress": 0.0,
+      "avatarMotionId": 34,
+      "loopBars": 2.0,
+      "offset": 0.05000000074505806
+    },
+    {
+      "bar": 22,
+      "barProgress": 0.0,
+      "avatarMotionId": 34,
+      "loopBars": 3.0,
+      "offset": 0.05000000074505806
+    },
+    {
+      "bar": 25,
+      "barProgress": 0.0,
+      "avatarMotionId": 32,
+      "loopBars": 0.5,
+      "offset": 0.02500000037252903
+    },
+    {
+      "bar": 41,
+      "barProgress": 0.0,
+      "avatarMotionId": 34,
+      "loopBars": 2.0,
+      "offset": 0.05000000074505806
+    },
+    {
+      "bar": 49,
+      "barProgress": 0.0,
+      "avatarMotionId": 32,
+      "loopBars": 0.5,
+      "offset": 0.02500000037252903
+    },
+    {
+      "bar": 65,
+      "barProgress": 0.0,
+      "avatarMotionId": 34,
+      "loopBars": 2.0,
+      "offset": 0.05000000074505806
+    },
+    {
+      "bar": 73,
+      "barProgress": 0.0,
+      "avatarMotionId": 34,
+      "loopBars": 4.0,
+      "offset": 0.05000000074505806
+    },
+    {
+      "bar": 77,
+      "barProgress": 0.0,
+      "avatarMotionId": 35,
+      "loopBars": 0.5,
+      "offset": 0.05000000074505806
+    }
+  ],
+  "penlightEvents": [
+    {
+      "bar": 0,
+      "barProgress": 0.5,
+      "penlightColorId": 22,
+      "penlightRangeStart": 0.0,
+      "penlightRangeEnd": 0.8999999761581421,
+      "offset": 2.0
+    }
+  ],
+  "soundEffectEvents": [
+    {
+      "bar": 0,
+      "barProgress": 0.0,
+      "soundEffect": "se_vl_0006"
+    },
+    {
+      "bar": 77,
+      "barProgress": 0.0,
+      "soundEffect": "se_vl_0004"
+    }
+  ],
+  "ambientLightEvents": [
+    {
+      "bar": 0,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.04313725605607033,
+        "g": 0.19607843458652496,
+        "b": 0.29411765933036804,
+        "a": 1.0
+      },
+      "intensity": 0.009999999776482582,
+      "characterIndex": -1,
+      "duration": 0.0
+    },
+    {
+      "bar": 0,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.3686274588108063,
+        "g": 0.2078431397676468,
+        "b": 0.11372549086809158,
+        "a": 1.0
+      },
+      "intensity": 0.8999999761581421,
+      "characterIndex": 0,
+      "duration": 0.0
+    },
+    {
+      "bar": 1,
+      "barProgress": 0.75,
+      "color": {
+        "r": 0.04313725605607033,
+        "g": 0.19607843458652496,
+        "b": 0.29411765933036804,
+        "a": 1.0
+      },
+      "intensity": 0.009999999776482582,
+      "characterIndex": -1,
+      "duration": 1.5
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.5,
+      "color": {
+        "r": 0.04313725605607033,
+        "g": 0.19607843458652496,
+        "b": 0.29411765933036804,
+        "a": 1.0
+      },
+      "intensity": 0.800000011920929,
+      "characterIndex": -1,
+      "duration": 0.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.5,
+      "color": {
+        "r": 0.3490196168422699,
+        "g": 0.3490196168422699,
+        "b": 0.48235294222831726,
+        "a": 1.0
+      },
+      "intensity": 1.0,
+      "characterIndex": 0,
+      "duration": 0.0
+    },
+    {
+      "bar": 41,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.04313725605607033,
+        "g": 0.19607843458652496,
+        "b": 0.29411765933036804,
+        "a": 1.0
+      },
+      "intensity": 0.009999999776482582,
+      "characterIndex": -1,
+      "duration": 2.0
+    },
+    {
+      "bar": 41,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.3686274588108063,
+        "g": 0.2078431397676468,
+        "b": 0.11372549086809158,
+        "a": 1.0
+      },
+      "intensity": 0.6000000238418579,
+      "characterIndex": 0,
+      "duration": 2.0
+    },
+    {
+      "bar": 48,
+      "barProgress": 0.8999999761581421,
+      "color": {
+        "r": 0.3490196168422699,
+        "g": 0.3490196168422699,
+        "b": 0.48235294222831726,
+        "a": 1.0
+      },
+      "intensity": 1.0,
+      "characterIndex": 0,
+      "duration": 0.0
+    },
+    {
+      "bar": 49,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.04313725605607033,
+        "g": 0.19607843458652496,
+        "b": 0.29411765933036804,
+        "a": 1.0
+      },
+      "intensity": 0.800000011920929,
+      "characterIndex": -1,
+      "duration": 0.0
+    },
+    {
+      "bar": 76,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.3803921639919281,
+        "a": 1.0
+      },
+      "intensity": 0.5,
+      "characterIndex": -1,
+      "duration": 2.0
+    },
+    {
+      "bar": 76,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.3803921639919281,
+        "a": 1.0
+      },
+      "intensity": 0.5,
+      "characterIndex": 0,
+      "duration": 2.0
+    },
+    {
+      "bar": 78,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.3803921639919281,
+        "a": 1.0
+      },
+      "intensity": 0.0,
+      "characterIndex": -1,
+      "duration": 4.0
+    },
+    {
+      "bar": 78,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.3803921639919281,
+        "a": 1.0
+      },
+      "intensity": 0.0,
+      "characterIndex": 0,
+      "duration": 4.0
+    }
+  ],
+  "fogEvents": [
+    {
+      "bar": 0,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.0470588244497776,
+        "g": 0.03529411926865578,
+        "b": 0.15294118225574493,
+        "a": 0.501960813999176
+      },
+      "near": 0.0,
+      "far": 10.0,
+      "duration": 0.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.0,
+      "color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 0.501960813999176
+      },
+      "near": 0.0,
+      "far": 0.0,
+      "duration": 0.05000000074505806
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.5,
+      "color": {
+        "r": 0.03529411926865578,
+        "g": 0.0313725508749485,
+        "b": 0.15294118225574493,
+        "a": 0.2666666805744171
+      },
+      "near": 0.0,
+      "far": 12.0,
+      "duration": 0.5
+    },
+    {
+      "bar": 41,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.0470588244497776,
+        "g": 0.03529411926865578,
+        "b": 0.15294118225574493,
+        "a": 0.2666666805744171
+      },
+      "near": 0.0,
+      "far": 11.0,
+      "duration": 0.5
+    },
+    {
+      "bar": 48,
+      "barProgress": 0.8999999761581421,
+      "color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 0.501960813999176
+      },
+      "near": 0.0,
+      "far": 0.0,
+      "duration": 0.05000000074505806
+    },
+    {
+      "bar": 49,
+      "barProgress": 0.0,
+      "color": {
+        "r": 0.03529411926865578,
+        "g": 0.0313725508749485,
+        "b": 0.15294118225574493,
+        "a": 0.2666666805744171
+      },
+      "near": 0.0,
+      "far": 12.0,
+      "duration": 0.5
+    }
+  ],
+  "effectEvents": [
+    {
+      "bar": 0,
+      "barProgress": 0.5,
+      "assetbundleName": "stage_entry_light",
+      "characterIndex": 0,
+      "duration": 1.875
+    },
+    {
+      "bar": 0,
+      "barProgress": 0.699999988079071,
+      "assetbundleName": "stage_spot_light",
+      "characterIndex": 0,
+      "duration": 23.125
+    },
+    {
+      "bar": 4,
+      "barProgress": 0.0,
+      "assetbundleName": "stage_kira",
+      "characterIndex": -1,
+      "duration": 9.375
+    },
+    {
+      "bar": 15,
+      "barProgress": 0.0,
+      "assetbundleName": "stage_kira_blue",
+      "characterIndex": -1,
+      "duration": 6.875
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.0,
+      "assetbundleName": "stage_kira_02",
+      "characterIndex": -1,
+      "duration": 25.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.0,
+      "assetbundleName": "stage_splash_front",
+      "characterIndex": -1,
+      "duration": 1.875
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.0,
+      "assetbundleName": "stage_splash_back",
+      "characterIndex": -1,
+      "duration": 1.875
+    },
+    {
+      "bar": 29,
+      "barProgress": 0.0,
+      "assetbundleName": "stage_square",
+      "characterIndex": 0,
+      "duration": 3.125
+    },
+    {
+      "bar": 30,
+      "barProgress": 0.0,
+      "assetbundleName": "stage_circle",
+      "characterIndex": 0,
+      "duration": 1.875
+    },
+    {
+      "bar": 32,
+      "barProgress": 0.75,
+      "assetbundleName": "stage_splash_front",
+      "characterIndex": -1,
+      "duration": 1.875
+    },
+    {
+      "bar": 32,
+      "barProgress": 0.75,
+      "assetbundleName": "stage_smoke_front",
+      "characterIndex": -1,
+      "duration": 1.875
+    },
+    {
+      "bar": 40,
+      "barProgress": 0.75,
+      "assetbundleName": "stage_spot_light",
+      "characterIndex": -1,
+      "duration": 7.5
+    },
+    {
+      "bar": 48,
+      "barProgress": 0.8999999761581421,
+      "assetbundleName": "stage_smoke_front",
+      "characterIndex": -1,
+      "duration": 1.875
+    },
+    {
+      "bar": 48,
+      "barProgress": 0.8999999761581421,
+      "assetbundleName": "stage_splash_front",
+      "characterIndex": -1,
+      "duration": 1.875
+    },
+    {
+      "bar": 48,
+      "barProgress": 0.8999999761581421,
+      "assetbundleName": "stage_kira_03",
+      "characterIndex": -1,
+      "duration": 23.75
+    },
+    {
+      "bar": 48,
+      "barProgress": 0.8999999761581421,
+      "assetbundleName": "stage_smoke_back",
+      "characterIndex": -1,
+      "duration": 1.875
+    },
+    {
+      "bar": 48,
+      "barProgress": 0.8999999761581421,
+      "assetbundleName": "stage_splash_back",
+      "characterIndex": -1,
+      "duration": 1.875
+    },
+    {
+      "bar": 56,
+      "barProgress": 0.8999999761581421,
+      "assetbundleName": "stage_splash_front",
+      "characterIndex": -1,
+      "duration": 1.875
+    },
+    {
+      "bar": 56,
+      "barProgress": 0.8999999761581421,
+      "assetbundleName": "stage_splash_back",
+      "characterIndex": -1,
+      "duration": 1.875
+    },
+    {
+      "bar": 56,
+      "barProgress": 0.8999999761581421,
+      "assetbundleName": "stage_kira_02",
+      "characterIndex": -1,
+      "duration": 16.25
+    },
+    {
+      "bar": 73,
+      "barProgress": 0.0,
+      "assetbundleName": "stage_kira_fall",
+      "characterIndex": -1,
+      "duration": 4.375
+    }
+  ],
+  "stageEvents": [
+    {
+      "bar": 0,
+      "barProgress": 0.0,
+      "assetbundleName": "piapro_searchlightcolor_clear",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 0,
+      "barProgress": 0.0,
+      "assetbundleName": "piapro_pillarlightcolor_clear",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 0,
+      "barProgress": 0.0,
+      "assetbundleName": "piapro_pillarlight_off",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 0,
+      "barProgress": 0.0,
+      "assetbundleName": "piapro_beamlight_off",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 0,
+      "barProgress": 0.0,
+      "assetbundleName": "piapro_illumination_off",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_searchlightcolor_blue",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_pillarlightcolor_blue",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_searchlight_001_b02",
+      "loopBars": 2.5,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_illumination_001_b01",
+      "loopBars": 4.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_pillarlight_001_b2",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_beamlight_001_b00",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_speakerlight_on",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_speaker_001_b1",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_beamlight_off",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 40,
+      "barProgress": 0.0,
+      "assetbundleName": "piapro_speaker_off",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 40,
+      "barProgress": 0.0,
+      "assetbundleName": "piapro_illumination_off",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 40,
+      "barProgress": 0.0,
+      "assetbundleName": "piapro_searchlightcolor_clear",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 48,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_searchlightcolor_blue",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 48,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_searchlight_001_b02",
+      "loopBars": 2.5,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 48,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_speaker_001_b1",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 48,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_illumination_001_b01",
+      "loopBars": 4.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 77,
+      "barProgress": 0.0,
+      "assetbundleName": "piapro_speaker_off",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 77,
+      "barProgress": 0.0,
+      "assetbundleName": "piapro_illumination_off",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 77,
+      "barProgress": 0.0,
+      "assetbundleName": "piapro_pillarlightcolor_clear",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 77,
+      "barProgress": 0.0,
+      "assetbundleName": "piapro_speakerlight_off",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    },
+    {
+      "bar": 77,
+      "barProgress": 0.0,
+      "assetbundleName": "piapro_searchlightcolor_clear",
+      "loopBars": 1.0,
+      "stageIndex": -1,
+      "fade": 0.0
+    }
+  ],
+  "extensionModelAnimationEvents": [
+    {
+      "bar": 0,
+      "barProgress": 0.0,
+      "assetbundleName": "piapro_slcolorall_clear",
+      "loopBars": 1.0,
+      "fade": 0.0
+    },
+    {
+      "bar": 0,
+      "barProgress": 0.0,
+      "assetbundleName": "piapro_blcolorall_clear",
+      "loopBars": 1.0,
+      "fade": 0.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_slcolorall_blue",
+      "loopBars": 1.0,
+      "fade": 0.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.5099999904632568,
+      "assetbundleName": "piapro_slcolorbottom_clear",
+      "loopBars": 1.0,
+      "fade": 0.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_sltop_sway01-b01",
+      "loopBars": 3.0,
+      "fade": 0.0
+    },
+    {
+      "bar": 24,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_slside_sway01-b01",
+      "loopBars": 3.0,
+      "fade": 0.0
+    },
+    {
+      "bar": 40,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_slcolorall_clear",
+      "loopBars": 1.0,
+      "fade": 0.0
+    },
+    {
+      "bar": 48,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_slcolorall_blue",
+      "loopBars": 1.0,
+      "fade": 0.0
+    },
+    {
+      "bar": 48,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_sltop_sway01-b01",
+      "loopBars": 3.0,
+      "fade": 0.0
+    },
+    {
+      "bar": 48,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_slbottom_sway01-b01",
+      "loopBars": 3.0,
+      "fade": 0.0
+    },
+    {
+      "bar": 48,
+      "barProgress": 0.5,
+      "assetbundleName": "piapro_slside_sway01-b01",
+      "loopBars": 3.0,
+      "fade": 0.0
+    },
+    {
+      "bar": 77,
+      "barProgress": 0.0,
+      "assetbundleName": "piapro_slcolorall_clear",
+      "loopBars": 1.0,
+      "fade": 0.0
+    }
+  ],
+  "jumpEvents": [
+    {
+      "bar": 49,
+      "barProgress": 0.0,
+      "maxHeight": 5.0,
+      "powerMin": 0.800000011920929,
+      "powerMax": 3.0,
+      "gravity": 2.0,
+      "isInfinite": 0,
+      "duration": 24.0,
+      "cpuRandomTimeMin": 1.5,
+      "cpuRandomTimeMax": 4.0,
+      "autoJumpRandomness": 0.4000000059604645
+    }
+  ],
+  "actionTimeEvents": [],
+  "penlightTimeEvents": []
+}
